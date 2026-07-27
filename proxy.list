@@ -21,7 +21,8 @@ DOMAIN-SUFFIX,lilyya.top,Policy
 DOMAIN-SUFFIX,lily.lat,Policy
 DOMAIN-SUFFIX,lilyemby.cc,Policy
 DOMAIN-SUFFIX,lilyya.top,Policy
-DOMAIN,api.dandanplay.net
+DOMAIN,api.dandanplay.net,Policy
+DOMAIN,uscdn.netash.de,Policy
 DOMAIN,pt.keepfrds.com,Policy
 DOMAIN,lobe.paih.site,Policy
 DOMAIN,azcdn.netash.de,Policy
